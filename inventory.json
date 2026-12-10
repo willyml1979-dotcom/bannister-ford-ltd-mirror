@@ -1,7 +1,7 @@
 {
   "dealership": "Bannister Ford Ltd",
-  "generated_at": "2026-11-17T17:27:00",
-  "vehicle_count": 270,
+  "generated_at": "2026-12-09T17:47:08",
+  "vehicle_count": 281,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -11,6 +11,14 @@
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/5fd2c53353e5.html",
       "condition": "used",
       "price": 15999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Used2014FordF-150XLT",
+      "vin": "1FTMF1CM6EKF41036",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/4c1a836902b0.html",
+      "condition": "used",
+      "price": 12740.0,
       "price_currency": "CAD"
     },
     {
@@ -24,6 +32,14 @@
       "vin": "1FTEX1EPXFFA17164",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/779efd86d5a4.html",
       "condition": "used"
+    },
+    {
+      "name": "Used2016DodgeChallengerSRT Hellcat",
+      "vin": "2C3CDZC91GH244704",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/bfff73eb3b64.html",
+      "condition": "used",
+      "price": 69666.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Used2017FordExpeditionXLT",
@@ -58,12 +74,10 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Used2018FordExpeditionXLT",
-      "vin": "1FMJU1JT3JEA35462",
-      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/4f908ed2a21e.html",
-      "condition": "used",
-      "price": 19799.0,
-      "price_currency": "CAD"
+      "name": "Used2017ToyotaHighlanderXLE",
+      "vin": "5TDJZRFH5HS508176",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/972f03d6b83f.html",
+      "condition": "used"
     },
     {
       "name": "Used2018FordF-150Lariat",
@@ -75,6 +89,18 @@
       "name": "Used2018FordF-53 Motorhome Stripped Chassis",
       "vin": "1F65F5DY4J0A12416",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/070de118192a.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2018HondaCR-VEX-L",
+      "vin": "2HKRW2H87JH103738",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/e70072ea49eb.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2019FordF-150XLT",
+      "vin": "1FTFW1E5XKFD05234",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/584473cfe65d.html",
       "condition": "used"
     },
     {
@@ -100,6 +126,12 @@
       "condition": "used"
     },
     {
+      "name": "Used2020FordF-150XLT",
+      "vin": "1FTFW1E45LFA65552",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/d67d7911a3c1.html",
+      "condition": "used"
+    },
+    {
       "name": "Used2020Ram3500Laramie",
       "vin": "3C63R3JL9LG271546",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/b28655a02867.html",
@@ -114,12 +146,10 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Used2021ChevroletTraxLT",
-      "vin": "KL7CJPSB2MB301779",
-      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/32d2a2f23282.html",
-      "condition": "used",
-      "price": 19799.0,
-      "price_currency": "CAD"
+      "name": "Used2021FordBronco SportOuter Banks",
+      "vin": "3FMCR9C67MRA90059",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/39e8d1905939.html",
+      "condition": "used"
     },
     {
       "name": "Used2021FordEdgeSEL",
@@ -134,6 +164,12 @@
       "condition": "used",
       "price": 26558.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "Used2021ToyotaHighlanderXSE",
+      "vin": "5TDLZRBH0MS112889",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/f7caf8ac3493.html",
+      "condition": "used"
     },
     {
       "name": "Used2022BuickEnvisionPreferred",
@@ -194,6 +230,12 @@
       "condition": "used",
       "price": 43887.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "Used2022Ram1500Sport",
+      "vin": "1C6SRFVT7NN464554",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/9d34726390b1.html",
+      "condition": "used"
     },
     {
       "name": "Used2023ChevroletTahoePremier",
@@ -336,6 +378,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Used2024FordBroncoBig Bend",
+      "vin": "1FMDE7BH0RLA32713",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/e519028a1b91.html",
+      "condition": "used",
+      "price": 43249.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Used2024FordE-Series Cutaway",
       "vin": "1FDXE4FN7RDD19178",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/076ca79a85ff.html",
@@ -473,7 +523,9 @@
       "name": "Used2025FordEscapePlatinum",
       "vin": "1FMCU9JA8SUA94150",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/0a9d8d4095d4.html",
-      "condition": "used"
+      "condition": "used",
+      "price": 30854.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Used2025FordEscapePlatinum",
@@ -487,7 +539,9 @@
       "name": "Used2025FordEscapePlatinum",
       "vin": "1FMCU9JA2SUB05224",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/09bbadf16ade.html",
-      "condition": "used"
+      "condition": "used",
+      "price": 30854.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Used2025FordEscapePlatinum",
@@ -496,6 +550,12 @@
       "condition": "used",
       "price": 31449.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "Used2025FordF-150Lariat",
+      "vin": "1FTFW5L8XSKE11405",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/de83dca32b34.html",
+      "condition": "used"
     },
     {
       "name": "Used2025FordF-150Lariat",
@@ -514,16 +574,12 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Used2025FordF-150Platinum",
-      "vin": "1FTFW7L82SFA67699",
-      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/7c7074c55176.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2025FordF-150Raptor",
-      "vin": "1FTFW1RG3SFA88282",
-      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/86202765dbfe.html",
-      "condition": "used"
+      "name": "Used2025FordF-150STX",
+      "vin": "1FTEW2LP0SKE37433",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/f966e2b16f47.html",
+      "condition": "used",
+      "price": 51364.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Used2025FordF-150STX",
@@ -548,6 +604,12 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Used2025FordF-150XLT",
+      "vin": "1FTFW3L8XSFB86593",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/5e08cb0ba9a2.html",
+      "condition": "used"
+    },
+    {
       "name": "Used2025FordTransit Passenger WagonXL",
       "vin": "1FBAX9C8XSKA00198",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/76d2b160ae12.html",
@@ -562,6 +624,12 @@
       "condition": "used",
       "price": 74397.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "Used2025MazdaCX-5GS",
+      "vin": "JM3KFBCLXS0547747",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/dc757c917f85.html",
+      "condition": "used"
     },
     {
       "name": "Used2025MitsubishiRVRES",
@@ -596,6 +664,12 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Used2026ChevroletSilverado 2500HDLT",
+      "vin": "2GC1KNE70T1125963",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/7448c03042ec.html",
+      "condition": "used"
+    },
+    {
       "name": "Used2026FordBroncoBase",
       "vin": "1FMEE6BHXTLA77843",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/44823fd96ea0.html",
@@ -605,7 +679,9 @@
       "name": "Used2026FordBronco SportOuter Banks",
       "vin": "3FMCR9CN2TRE15898",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/0d2a7e56dc15.html",
-      "condition": "used"
+      "condition": "used",
+      "price": 37758.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Used2026FordBronco SportOuter Banks",
@@ -614,6 +690,12 @@
       "condition": "used",
       "price": 38258.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "Used2026FordSuper Duty F-350 SRWPlatinum",
+      "vin": "1FT8W3BM5TED59774",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/b98030b7f762.html",
+      "condition": "used"
     },
     {
       "name": "Used2026GMCYukon XLAT4 Ultimate",
@@ -641,14 +723,6 @@
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/db52cc51998c.html",
       "condition": "used",
       "price": 114099.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New2027FordSuper Duty F-350 SRWKing Ranch",
-      "vin": "1FT8W3BM5VEC33370",
-      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/fe9aea25b3ad.html",
-      "condition": "used",
-      "price": 137922.0,
       "price_currency": "CAD"
     },
     {
