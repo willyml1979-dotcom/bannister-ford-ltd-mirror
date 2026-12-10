@@ -1,7 +1,7 @@
 {
   "dealership": "Bannister Ford Ltd",
-  "generated_at": "2026-12-09T17:47:08",
-  "vehicle_count": 281,
+  "generated_at": "2026-12-10T10:19:20",
+  "vehicle_count": 309,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -870,6 +870,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New2026FordBronco SportBig Bend",
+      "vin": "3FMCR9BN6TRF42056",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/d8530def9ebc.html",
+      "condition": "new",
+      "price": 42322.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New2026FordBronco SportOuter Banks",
       "vin": "3FMCR9CN1TRE84954",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/334e88aba633.html",
@@ -887,6 +895,14 @@
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/6f899d373e6c.html",
       "condition": "new",
       "price": 47379.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2026FordBronco SportOuter Banks",
+      "vin": "3FMCR9CN5TRF41978",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/fcce68ad4ebe.html",
+      "condition": "new",
+      "price": 47132.0,
       "price_currency": "CAD"
     },
     {
@@ -932,7 +948,7 @@
       "vin": "1FTFW5L87TFB55749",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/e9bd848dade2.html",
       "condition": "new",
-      "price": 80890.0,
+      "price": 83038.0,
       "price_currency": "CAD"
     },
     {
@@ -953,10 +969,26 @@
     },
     {
       "name": "New2026FordF-150Lariat",
+      "vin": "1FTFW5L84TFB74744",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/0f5dcc93cc6f.html",
+      "condition": "new",
+      "price": 84915.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2026FordF-150Lariat",
+      "vin": "1FTFW5L8XTFC53478",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/b4690efd07db.html",
+      "condition": "new",
+      "price": 82507.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2026FordF-150Lariat",
       "vin": "1FTFW5L89TFB79213",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/48820eb32527.html",
       "condition": "new",
-      "price": 82514.0,
+      "price": 84273.0,
       "price_currency": "CAD"
     },
     {
@@ -972,7 +1004,7 @@
       "vin": "1FTFW5L89TKD66619",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/c5553ed29dc0.html",
       "condition": "new",
-      "price": 83860.0,
+      "price": 88036.0,
       "price_currency": "CAD"
     },
     {
@@ -996,7 +1028,7 @@
       "vin": "1FTFW5L86TKE33855",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/46370eee65d4.html",
       "condition": "new",
-      "price": 81040.0,
+      "price": 83679.0,
       "price_currency": "CAD"
     },
     {
@@ -1012,7 +1044,7 @@
       "vin": "1FTFW5L81TFB10371",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/5a98aad504e5.html",
       "condition": "new",
-      "price": 80890.0,
+      "price": 83638.0,
       "price_currency": "CAD"
     },
     {
@@ -1028,7 +1060,7 @@
       "vin": "1FTFW5L89TKD77605",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/efcd4cbec5a6.html",
       "condition": "new",
-      "price": 84160.0,
+      "price": 78429.0,
       "price_currency": "CAD"
     },
     {
@@ -1281,10 +1313,26 @@
     },
     {
       "name": "New2026FordF-150Lariat",
+      "vin": "1FTFW5L8XTKF01932",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/7bcc3e41312f.html",
+      "condition": "new",
+      "price": 83190.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2026FordF-150Lariat",
       "vin": "1FTFW5L56TFC40720",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/3a867d5a917f.html",
       "condition": "new",
       "price": 99430.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2026FordF-150Lariat",
+      "vin": "1FTFW5L86TKF42252",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/357e9f8ab511.html",
+      "condition": "new",
+      "price": 87189.0,
       "price_currency": "CAD"
     },
     {
@@ -1352,11 +1400,35 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New2026FordF-150Raptor",
+      "vin": "1FTFW1RG4TFB86349",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/9c08e565bb8f.html",
+      "condition": "new",
+      "price": 113970.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2026FordF-150Tremor",
+      "vin": "1FTFW4L58TFC20155",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/64301c839842.html",
+      "condition": "new",
+      "price": 82240.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New2026FordF-150Tremor",
       "vin": "1FTFW4L84TFC11186",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/5bd2c15bcc02.html",
       "condition": "new",
       "price": 79024.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2026FordF-150Tremor",
+      "vin": "1FTFW4L55TFC19657",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/e0836eff62fd.html",
+      "condition": "new",
+      "price": 86324.0,
       "price_currency": "CAD"
     },
     {
@@ -1545,9 +1617,11 @@
     },
     {
       "name": "New2026FordF-150XLT",
-      "vin": "1FTFW3L80TKE41518",
-      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/9fadfe87c159.html",
-      "condition": "new"
+      "vin": "1FTFW3L80TKE46444",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/2172601bae8b.html",
+      "condition": "new",
+      "price": 76962.0,
+      "price_currency": "CAD"
     },
     {
       "name": "New2026FordF-150XLT",
@@ -1620,6 +1694,22 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New2026FordMaverickLARIAT",
+      "vin": "3FTTW8SA0TRB27626",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/3bd47b60d81e.html",
+      "condition": "new",
+      "price": 49245.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2026FordMaverickLARIAT",
+      "vin": "3FTTW8S31TRB71670",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/831ea1c36555.html",
+      "condition": "new",
+      "price": 49095.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New2026FordMaverickXLT",
       "vin": "3FTTW8JA4TRA81221",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/abad9ec47d5d.html",
@@ -1652,6 +1742,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New2026FordMaverickXLT",
+      "vin": "3FTTW8JA9TRB42496",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/4b73d34b5349.html",
+      "condition": "new",
+      "price": 43590.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New2026FordRangerLARIAT",
       "vin": "1FTER4KP1TLE38364",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/dd9247acfb3c.html",
@@ -1672,12 +1770,6 @@
       "condition": "new",
       "price": 58746.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "New2026FordRangerXL",
-      "vin": "1FTER4PH7TLE22798",
-      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/38dacc00e6c1.html",
-      "condition": "new"
     },
     {
       "name": "New2026FordRangerXL",
@@ -1822,6 +1914,18 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New2027FordBronco SportBadlands",
+      "vin": "3FMCR9DA7VRE05141",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/82480437c047.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027FordBronco SportBig Bend",
+      "vin": "3FMCR9BN3VRE05921",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/878118247f57.html",
+      "condition": "new"
+    },
+    {
       "name": "New2027FordExpeditionActive Max",
       "vin": "1FMJK1J80VEA05259",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/e9ed360401f1.html",
@@ -1843,6 +1947,12 @@
       "name": "New2027FordExpeditionKing Ranch",
       "vin": "1FMJU1P84VEA23278",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/b24b48c3c810.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027FordExpeditionPlatinum Max",
+      "vin": "1FMJK1MG3VEA43443",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/a657bfeaf745.html",
       "condition": "new"
     },
     {
@@ -1931,6 +2041,14 @@
     },
     {
       "name": "New2027FordExplorerTremor",
+      "vin": "1FMUK8JH4VGA84459",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/80ecfa420801.html",
+      "condition": "new",
+      "price": 66142.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027FordExplorerTremor",
       "vin": "1FMUK8JH5VGA05073",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/73597fc3d0b6.html",
       "condition": "new"
@@ -1942,10 +2060,58 @@
       "condition": "new"
     },
     {
-      "name": "New2027FordSuper Duty F-250 SRWLARIAT",
-      "vin": "1FT7W2BM9VEC42384",
-      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/db52cc51998c.html",
+      "name": "New2027FordF-150Lariat",
+      "vin": "1FTFW5L57VFA25981",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/e19142e53a41.html",
       "condition": "new"
+    },
+    {
+      "name": "New2027FordF-150Lariat",
+      "vin": "1FTFW5L86VFA04873",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/448d787e02d1.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027FordF-150XLT",
+      "vin": "1FTFW3L80VFA04016",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/03cddb562152.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027FordF-150XLT",
+      "vin": "1FTFW3L85VFA19871",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/c63fc2ec30e1.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027FordMaverickTremor",
+      "vin": "3FTTW8NA8VRA03571",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/7be32bca875c.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027FordSuper Duty F-350 DRWKing Ranch",
+      "vin": "2FT8W3DM3VBA05327",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/bcc8888bac36.html",
+      "condition": "new",
+      "price": 129339.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027FordSuper Duty F-350 DRWLariat",
+      "vin": "2FT8W3DM7VBA07128",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/bce76183f6c8.html",
+      "condition": "new",
+      "price": 125383.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027FordSuper Duty F-350 DRWLariat",
+      "vin": "2FT8W3DM6VBA07119",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/444f5f0f4fcc.html",
+      "condition": "new",
+      "price": 124583.0,
+      "price_currency": "CAD"
     },
     {
       "name": "New2027FordSuper Duty F-350 SRWKing Ranch",
@@ -1960,6 +2126,14 @@
       "vin": "1FT8W3BM4VEC65856",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/329afa276241.html",
       "condition": "new"
+    },
+    {
+      "name": "New2027FordSuper Duty F-350 SRWLariat",
+      "vin": "1FT8W3BN7VEC97628",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/ddacbc36ab0d.html",
+      "condition": "new",
+      "price": 99943.0,
+      "price_currency": "CAD"
     },
     {
       "name": "New2027FordSuper Duty F-350 SRWPlatinum",
@@ -1997,6 +2171,30 @@
     },
     {
       "name": "New2027FordSuper Duty F-350 SRWXLT",
+      "vin": "2FT8W3BNXVBA03960",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/05ac4c27326c.html",
+      "condition": "new",
+      "price": 85020.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027FordSuper Duty F-350 SRWXLT",
+      "vin": "2FT8W3BN1VBA03927",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/3371044679cb.html",
+      "condition": "new",
+      "price": 85020.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027FordSuper Duty F-350 SRWXLT",
+      "vin": "2FT8W3BN0VBA02056",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/a73c03774bca.html",
+      "condition": "new",
+      "price": 84005.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027FordSuper Duty F-350 SRWXLT",
       "vin": "2FT8W3BNXVBA03750",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/98a776afe053.html",
       "condition": "new"
@@ -2005,6 +2203,12 @@
       "name": "New2027FordSuper Duty F-450 DRWKing Ranch",
       "vin": "1FT8W4DM2VEC65308",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/32ffd7e6b9cb.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027FordSuper Duty F-550 DRWXLT",
+      "vin": "2FDSW5HT6VBA18832",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/0ac5044a9c31.html",
       "condition": "new"
     },
     {
@@ -2053,6 +2257,12 @@
       "name": "New2027FordTransit Passenger WagonXL",
       "vin": "1FBAX9CGXVKA09365",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/b58414b86aee.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027FordTransit Passenger WagonXL",
+      "vin": "1FBAX9CG2VKA40156",
+      "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/new/31b8c939a88b.html",
       "condition": "new"
     },
     {
