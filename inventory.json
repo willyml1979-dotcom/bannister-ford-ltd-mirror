@@ -1,6 +1,6 @@
 {
   "dealership": "Bannister Ford Ltd",
-  "generated_at": "2026-12-10T10:19:20",
+  "generated_at": "2026-12-10T21:10:04",
   "vehicle_count": 309,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -25,7 +25,9 @@
       "name": "Used2015FordF-150XLT",
       "vin": "1FTEX1EPXFFA17164",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/7b4d840d1237.html",
-      "condition": "used"
+      "condition": "used",
+      "price": 13966.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Used2015FordF-150XLT",
@@ -155,7 +157,9 @@
       "name": "Used2021FordEdgeSEL",
       "vin": "2FMPK4J98MBA08747",
       "url": "https://willyml1979-dotcom.github.io/bannister-ford-ltd-mirror/used/d933f3032e84.html",
-      "condition": "used"
+      "condition": "used",
+      "price": 25458.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Used2021FordEdgeSEL",
